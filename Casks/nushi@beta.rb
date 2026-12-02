@@ -1,8 +1,8 @@
 # Both of the tap's casks, written by tools/cask.sh: nushi has releases only, nushi@beta beta versions too and each
 # release that passes them (ADR 0108). They install the same app, so one of them at a time.
 cask "nushi@beta" do
-  version "0.62.0-beta.3"
-  sha256 "d5ed19eb6c50a3016faeaa98edd0e51a3a4ad1f71eaf780b6baf197614a12bfc"
+  version "0.62.0-beta.4"
+  sha256 "8083889dea4c4b8ce3987e9d391084bb62fdb4f065f0f04b51f75f6c3ac1a16d"
 
   url "https://github.com/afrase/nushi/releases/download/v#{version}/Nushi-#{version}.zip"
   name "Nushi"
@@ -16,8 +16,9 @@ cask "nushi@beta" do
 
   app "Nushi.app"
 
-  # Releases are signed ad hoc, not notarized, so Gatekeeper would refuse the first launch. Installing from this tap
-  # stands in for it: clearing the quarantine flag is what Homebrew's removed --no-quarantine did (ADR 0055).
+  # Releases are signed with Nushi's own certificate, not Apple's, and not notarized, so Gatekeeper would refuse the
+  # first launch. Installing from this tap stands in for it: clearing the quarantine flag is what Homebrew's removed
+  # --no-quarantine did (ADR 0055).
   postflight_steps do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Nushi.app"]
   end
