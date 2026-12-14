@@ -1,8 +1,8 @@
 # Both of the tap's casks, written by tools/cask.sh: nushi has releases only, nushi@beta beta versions too and each
 # release that passes them (ADR 0108). They install the same app, so one of them at a time.
 cask "nushi@beta" do
-  version "0.71.0-beta.2"
-  sha256 "e9217e96502545a65e08b5eb08256f8a29ba1f5ab851aee4853a6a0a32b370ec"
+  version "0.71.0-beta.3"
+  sha256 "22feca96e690e6a799fe4da8502ad26178aa7712c80e3016240af823e166ec51"
 
   url "https://github.com/afrase/nushi/releases/download/v#{version}/Nushi-#{version}.zip"
   name "Nushi"
@@ -30,7 +30,8 @@ cask "nushi@beta" do
   uninstall quit: "com.nushihq.Nushi"
 
   # Nushi's own data: chats' copies, settings, keys, logs and the agents' adapters. Not the agents' own folders
-  # (~/.claude, ~/.codex, …), which hold their history.
+  # (~/.claude, ~/.codex, …), which hold their history, nor the assistant's home, ~/.nushi/assistant, which is the
+  # person's memory and is taken up by a Nushi installed again (ADR 0168).
   zap trash: [
     "~/Library/Application Support/Nushi",
     "~/Library/Preferences/com.nushihq.Nushi.plist",
