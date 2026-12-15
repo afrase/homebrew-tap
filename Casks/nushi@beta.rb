@@ -1,8 +1,8 @@
 # Both of the tap's casks, written by tools/cask.sh: nushi has releases only, nushi@beta beta versions too and each
 # release that passes them (ADR 0108). They install the same app, so one of them at a time.
 cask "nushi@beta" do
-  version "0.71.0-beta.8"
-  sha256 "9aa8d95e1a8744198dc4c8af3e5a7cfb08895452ab9c9d97499d590a82a167bb"
+  version "0.71.0-beta.9"
+  sha256 "54e7571228c736d0ebbf1579e4ccf737a9ed41c225d6315b2564351a44c988d5"
 
   url "https://github.com/afrase/nushi/releases/download/v#{version}/Nushi-#{version}.zip"
   name "Nushi"
