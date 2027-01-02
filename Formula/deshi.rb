@@ -6,23 +6,23 @@ class Deshi < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/afrase/deshi/releases/download/v0.4.4/deshi_0.4.4_darwin_arm64.tar.gz"
-      sha256 "7e089dce6083608c76fb1b52039d2571129e50bb880d5b7d2a41f2ae73d97d42"
+      url "https://github.com/afrase/deshi/releases/download/v0.5.0/deshi_0.5.0_darwin_arm64.tar.gz"
+      sha256 "40fed792e0c5bbb4246426a4861366a3174d845cbf5f21afda424749a611d3f4"
     end
     on_intel do
-      url "https://github.com/afrase/deshi/releases/download/v0.4.4/deshi_0.4.4_darwin_amd64.tar.gz"
-      sha256 "bbe88fe1168d712ca87730a220226d53254e5614c35755073753deec728c7af0"
+      url "https://github.com/afrase/deshi/releases/download/v0.5.0/deshi_0.5.0_darwin_amd64.tar.gz"
+      sha256 "5fbae891df4b390c3e2315ae57c9988a299bb0967b3b3cdeb95b03f8a885a4ae"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/afrase/deshi/releases/download/v0.4.4/deshi_0.4.4_linux_arm64.tar.gz"
-      sha256 "02ffe6f452d485b24f8c7c5521f61e77dc31390bbda15c3edf2912b6e5fa94fb"
+      url "https://github.com/afrase/deshi/releases/download/v0.5.0/deshi_0.5.0_linux_arm64.tar.gz"
+      sha256 "717dc32900970d15bcca2ee8f0403a389ed0f102ea45785620f8b88031c2ad99"
     end
     on_intel do
-      url "https://github.com/afrase/deshi/releases/download/v0.4.4/deshi_0.4.4_linux_amd64.tar.gz"
-      sha256 "48afc786f7a66aa520f2902bc81842d545dcc9d4a2cb8ca0d641c3c456375a49"
+      url "https://github.com/afrase/deshi/releases/download/v0.5.0/deshi_0.5.0_linux_amd64.tar.gz"
+      sha256 "3bb23d5bd3c8f6bb1c96e5ae2d00b2a468946f9cd8637363c7d30fa8c451b213"
     end
   end
 
